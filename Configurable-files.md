@@ -1,6 +1,6 @@
 #### Configuration file
 
-[GitHub](https://github.com/Shortninja66/StaffPlus/blob/master/resources/config.yml) | [Pastebin](http://pastebin.com/YQ5dgBsT)
+[GitHub](https://github.com/Shortninja66/StaffPlus/blob/master/resources/config.yml) | [Pastebin](http://pastebin.com/zfwSQdRT)
 
 ---
 
