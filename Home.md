@@ -3,7 +3,7 @@
 * [Submit issues](https://github.com/Shortninja66/StaffPlus/issues)
 * [Request features or ask questions](http://staffplus.shortninja.net/)
 * [Configurable files](https://github.com/Shortninja66/StaffPlus/wiki/Configurable-files)
-* [Plugin jar download](http://shortninja.net/files/Staff+.jar)
+* [Plugin jar download](https://www.spigotmc.org/resources/staff-the-ultimate-moderation-plugin.15151/history)
 * [Help wiki](https://github.com/Shortninja66/StaffPlus/wiki)
 
 #### Installation (for version 3.0)
