@@ -25,3 +25,9 @@
 #### Language file (Dutch)
 
 [GitHub](https://github.com/Shortninja66/StaffPlus/blob/master/lang/lang_nl.yml) | [Pastebin](http://pastebin.com/sNX6FHPP)
+
+---
+
+#### Language file (Spanish)
+
+[GitHub](https://github.com/Shortninja66/StaffPlus/blob/master/lang/lang_es.yml) | [Pastebin](http://pastebin.com/WXpLFpSn)
